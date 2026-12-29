@@ -1,34 +1,42 @@
 # aiava
 
-**A stand-alone talking avatar that runs on your own computer.**
+Stand-alone talking avatar. Runs locally in the browser, on WebGPU.
 
-[![Six expressions of aiava](expressions.jpg)](https://rollpopptery.github.io/aiava/)
+[![aiava](expressions.jpg)](https://rollpopptery.github.io/aiava/)
 
-Give aiava a text and it speaks it, with a natural voice, matching lips, expression and movement. Everything is generated live on your machine: no server, no account, no cloud, nothing to install.
+Text in; speech, lip sync, facial expression and head movement out, generated in real time by neural networks on the client. No backend, works offline.
 
-## Run it
+[Live demo](https://rollpopptery.github.io/aiava/) (400 MB initial load) · [Download](https://github.com/Rollpopptery/aiava/archive/refs/heads/main.zip) (400 MB)
 
-1. **[Download aiava](https://github.com/Rollpopptery/aiava/archive/refs/heads/main.zip)** (about 400 MB) and unpack it.
-2. Open `index.html`. It runs in your browser, also without a network.
-3. Type or open a text, and press **Say**.
+## Usage
 
-Or **[try it online](https://rollpopptery.github.io/aiava/)** first.
+Unpack and open `index.html`; `file://` is fine.
 
-## What it does
+Text accepts inline markup for mood, gaze and stress:
 
-- **Reads** any English text, from a line to a whole story.
-- **Acts:** six moods, glances and stressed words, written into the text: `[Warm] Hello. [Amused] You again?`
-- **Takes direction:** your own program or LLM can drive it live, and hears back what was said and what the person typed.
+```
+[Warm] Hello. [recall] I *almost* forgot. [Amused] You again?
+```
+
+## API
+
+JSON messages over a local WebSocket, `postMessage`, or `avatar.send()` in the page. Streaming text input, interruption, and events for speech and user input. Connect any program or LLM.
+
+```
+index.html?driver=ws://localhost:8422
+{"do": "say", "text": "[Warm] Hello."}
+```
+
+Docs and a dependency-free Python client: [`for developers/`](for%20developers/DRIVE.md)
 
 ## Requirements
 
-- A browser with WebGPU. Without it, aiava runs on the processor, with fewer pictures a second.
-- On Linux, Chromium browsers may need "Unsafe WebGPU Support" and "Vulkan" turned on in `chrome://flags`.
+WebGPU; falls back to WASM at a reduced frame rate. On Linux, Chromium may need `#enable-unsafe-webgpu` and `#enable-vulkan` in `chrome://flags`.
 
-## Developers
+## Stack
 
-aiava is driven with short JSON messages over a WebSocket on the same computer. Start with [`for developers/DRIVE.md`](for%20developers/DRIVE.md).
+Kokoro-82M (TTS), custom networks for face rendering, lips and head motion, ONNX Runtime Web.
 
-## Terms
+## License
 
-Free for non-commercial use: [CC BY-NC 4.0](LICENSE). The parts made by others keep their own licences: [`licences.txt`](licences.txt).
+[CC BY-NC 4.0](LICENSE). Third-party components: [`licences.txt`](licences.txt).
