@@ -2,6 +2,10 @@
 
 **Reads aloud, with a face.**
 
+[![Six expressions of aiava](expressions.jpg)](https://rollpopptery.github.io/aiava/)
+
+*A computer-made face: six moments from the app.*
+
 A web page with a photo-real face that reads any text you give it. Voice, face and movement are made in your own browser. Nothing is installed, and nothing leaves your computer.
 
 ## Two ways to use it
