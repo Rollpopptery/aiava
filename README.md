@@ -4,8 +4,6 @@
 
 [![Six expressions of aiava](expressions.jpg)](https://rollpopptery.github.io/aiava/)
 
-*A computer-made face: six moments from the app.*
-
 A web page with a photo-real face that reads any text you give it. Voice, face and movement are made in your own browser. Nothing is installed, and nothing leaves your computer.
 
 ## Two ways to use it
@@ -29,4 +27,4 @@ Your own program or LLM can drive it: words, moods, eyes and interruptions, over
 
 ## Terms
 
-Free for non-commercial use: [CC BY-NC 4.0](LICENSE). The parts made by others keep their own licences: [`licences.txt`](licences.txt). The face is computer-made.
+Free for non-commercial use: [CC BY-NC 4.0](LICENSE). The parts made by others keep their own licences: [`licences.txt`](licences.txt).
