@@ -1,0 +1,1 @@
+PART("models/painter_check_levers.bin",0,76,"VCwBPTyFkLyUq3U6eNdSvG6DDDtBDZs7SlyUO3svRjztgQw/Vs85PwAAAABbpqhA4iAtwAAAAAAAAAAAAAAAAMPNq8BG531A7JLRPw==")

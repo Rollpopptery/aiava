@@ -21,7 +21,7 @@ Messages are JSON. How they travel is a separate matter (last section).
 | `say` | speaks a line, with mood, eyes and stress |
 | `stop` | ends the line: `"at": "word"` (default) or `"now"`; waiting lines are dropped |
 | `mood` | changes its mood without words: `"mood": "Concerned"`, or `null` for none |
-| `look` | moves its eyes without words, and the head a little with them: `"at": "aside"` or `"at": [0.5, 0.2]`, `"for"`: seconds |
+| `look` | moves its eyes without words, and the head a little with them: `"at": "aside"` or `"at": [0.5, 0.2]`, `"for"`: seconds. `"at": "thinking"` holds the eyes up until the eyes are sent elsewhere, by a mark such as `[you]` or by `look`, the end of the line being said, or 20 s; send it before the words, or put `[thinking]` in the text |
 | `face` | holds levers by hand |
 | `voice` | sets how it speaks from now on: `{"do": "voice", "rate": 0.9}`; without values, back to neutral |
 | `presence` | what the driver is doing: `"state"`: `heard`, `working`, `asking`, `done` or `idle` |

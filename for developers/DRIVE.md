@@ -37,6 +37,7 @@ Embedded in another page: open aiava as `index.html?driver=parent` in an iframe,
     {"do": "stop"}                                   ends at the end of the word; "at": "now" at once
     {"do": "mood", "mood": "Concerned"}              without words; null for none
     {"do": "look", "at": "aside", "for": 2}          or "at": [0.5, 0.2], right and up
+    {"do": "look", "at": "thinking"}                 before the words, while you work it out; [you] in the text ends it
     {"do": "face", "set": {"smile": 0.6, "tilt": -0.3}, "for": 4}
     {"do": "voice", "rate": 0.9}                     from now on; without values, back to neutral
     {"do": "presence", "state": "working"}           heard, working, asking, done or idle
@@ -52,7 +53,7 @@ Every message gets `{"answer": "say", "ok": true, "id": "a1"}` or `{"answer": "s
 
 **Moods**, with a capital, at the start or where they change: [Warm] [Attentive] [Amused] [Doubtful] [Concerned] [Laugh]. A mood stays until the next one.
 
-**Eyes**, in small letters, just before the word: [you] at the person, [recall] remembering, [think] working it out, [aside] in passing, [far] into the distance, [down], [wide] surprised, [lift] making a point, [pinch] a difficulty, [narrow] sly, [soft], [worry].
+**Eyes**, in small letters, just before the word: [you] at the person, [recall] remembering, [think] working it out, [thinking] eyes up across sentences until [you] or another direction, or the end of the line, [aside] in passing, [far] into the distance, [down], [wide] surprised, [lift] making a point, [pinch] a difficulty, [narrow] sly, [soft], [worry].
 
 **Stress:** a star on each side of a *word*.
 
