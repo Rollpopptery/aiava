@@ -1,0 +1,10 @@
+aiava reads aloud, with a face. Version 1.0
+
+Open index.html in your browser. Nothing is installed, and nothing leaves this computer.
+
+It needs graphics access (WebGPU) to run well. If your browser does not give it, aiava says so and runs slowly.
+Tried so far: Chromium on Linux, with "Unsafe WebGPU Support" and "Vulkan" turned on in chrome://flags.
+
+Developers: your own program can drive aiava. See for developers/DRIVE.md
+
+For non-commercial use only. Credits: at the foot of the page. Licences: licences.txt
