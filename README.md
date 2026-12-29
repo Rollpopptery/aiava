@@ -1,29 +1,33 @@
 # aiava
 
-**Reads aloud, with a face.**
+**A stand-alone talking avatar that runs on your own computer.**
 
 [![Six expressions of aiava](expressions.jpg)](https://rollpopptery.github.io/aiava/)
 
-A web page with a photo-real face that reads any text you give it. Voice, face and movement are made in your own browser. Nothing is installed, and nothing leaves your computer.
+Give aiava a text and it speaks it, with a natural voice, matching lips, expression and movement. Everything is generated live on your machine: no server, no account, no cloud, nothing to install.
 
-## Two ways to use it
+## Run it
 
-**[Open it in your browser](https://rollpopptery.github.io/aiava/)** to try it. The first visit loads about 400 MB.
+1. **[Download aiava](https://github.com/Rollpopptery/aiava/archive/refs/heads/main.zip)** (about 400 MB) and unpack it.
+2. Open `index.html`. It runs in your browser, also without a network.
+3. Type or open a text, and press **Say**.
 
-**[Download it](https://github.com/Rollpopptery/aiava/archive/refs/heads/main.zip)** to keep it (about 400 MB). Unpack the ZIP, open the folder, and double-click `index.html`. From then on it needs no network.
+Or **[try it online](https://rollpopptery.github.io/aiava/)** first.
 
-Then type a text, or open one, and press **Say**.
+## What it does
+
+- **Reads** any English text, from a line to a whole story.
+- **Acts:** six moods, glances and stressed words, written into the text: `[Warm] Hello. [Amused] You again?`
+- **Takes direction:** your own program or LLM can drive it live, and hears back what was said and what the person typed.
 
 ## Requirements
 
 - A browser with WebGPU. Without it, aiava runs on the processor, with fewer pictures a second.
 - On Linux, Chromium browsers may need "Unsafe WebGPU Support" and "Vulkan" turned on in `chrome://flags`.
 
-Tested with Chromium 149 on Linux, on an Intel i7-13620H with its built-in graphics: 26 pictures a second while speaking.
-
 ## Developers
 
-Your own program or LLM can drive it: words, moods, eyes and interruptions, over a WebSocket on the same computer. See [`for developers/DRIVE.md`](for%20developers/DRIVE.md).
+aiava is driven with short JSON messages over a WebSocket on the same computer. Start with [`for developers/DRIVE.md`](for%20developers/DRIVE.md).
 
 ## Terms
 
