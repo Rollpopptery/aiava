@@ -29,6 +29,21 @@ index.html?driver=ws://localhost:8422
 
 Docs and a dependency-free Python client: [`for developers/`](for%20developers/DRIVE.md)
 
+## Raspberry Pi 5
+
+[![aiava on a Raspberry Pi 5](pi5.jpg)](https://github.com/Rollpopptery/aiava/releases/download/pi5-1.0.0/aiava-pi5.tar.xz)
+
+Runs natively in a borderless window. Browser controls, text socket for programs. No installation, works offline.
+
+[Download](https://github.com/Rollpopptery/aiava/releases/download/pi5-1.0.0/aiava-pi5.tar.xz) (73 MB)
+
+```
+tar xf aiava-pi5.tar.xz
+cd aiava
+./start
+./controls
+```
+
 ## Requirements
 
 WebGPU; falls back to WASM at a reduced frame rate. On Linux, Chromium may need `#enable-unsafe-webgpu` and `#enable-vulkan` in `chrome://flags`.
