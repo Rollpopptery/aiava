@@ -1,4 +1,4 @@
-aiava reads aloud, with a face. Version 1.1.0
+aiava reads aloud, with a face. Version 2.0.0
 
 Open index.html in your browser. Nothing is installed, and nothing leaves this computer.
 

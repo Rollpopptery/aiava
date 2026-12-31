@@ -6,7 +6,7 @@ Stand-alone talking avatar. Runs locally in the browser, on WebGPU.
 
 Text in; speech, lip sync, facial expression and head movement out, generated in real time by neural networks on the client. No backend, works offline.
 
-[Live demo](https://rollpopptery.github.io/aiava/) (400 MB initial load) · [Download](https://github.com/Rollpopptery/aiava/archive/refs/heads/main.zip) (400 MB)
+[Live demo](https://rollpopptery.github.io/aiava/) (70 MB initial load) · [Download](https://github.com/Rollpopptery/aiava/archive/refs/heads/main.zip) (70 MB)
 
 ## Usage
 
@@ -35,7 +35,7 @@ WebGPU; falls back to WASM at a reduced frame rate. On Linux, Chromium may need 
 
 ## Stack
 
-Kokoro-82M (TTS), custom networks for face rendering, lips and head motion, ONNX Runtime Web.
+Custom networks for speech (6.8M parameters, distilled from Kokoro-82M), face rendering, lips and head motion; ONNX Runtime Web.
 
 ## License
 
